@@ -17,17 +17,14 @@ Open http://localhost:3000.
 
 1. Push this folder to a fresh GitHub repo.
 2. On [vercel.com/new](https://vercel.com/new), import the repo (defaults are fine).
-3. Point a custom domain at it — strongly recommended to move off `gmail.com`
-   and `github.io` for the final launch.
+3. Point a custom domain at it for the final launch.
 
 ## What you MUST change before launch
 
 All content lives in [`lib/data.ts`](lib/data.ts).
 
-- **`site.email`** — replace `waheedm3742@gmail.com` with `hello@yourdomain.*`.
-  A gmail address on a high-end site is the single biggest trust downgrade.
-- **`site.bookingUrl`** — create a [cal.com](https://cal.com) link and paste.
-  Every primary CTA points here.
+- Keep pre-contract communication links out of the public portfolio when using
+  marketplaces that require on-platform messaging.
 - **`site.availability`** — currently reads *"Currently taking one new
   engagement per month."* Keep it honest. Update when it changes.
 - **`work[3]` (IsItLegit)** — I've written it as a MERN case study to back
@@ -57,8 +54,8 @@ All content lives in [`lib/data.ts`](lib/data.ts).
   and that structure answers it directly.
 - **Skills grouped as four narrative blocks**, not a list. Lists of
   technologies are a commodity signal; narrative is a senior one.
-- **Single CTA target** throughout — every primary button points to
-  `bookingUrl`. Secondary is always the email fallback.
+- **Marketplace-safe CTAs** throughout — buttons navigate to case studies,
+  experience, and availability content without exposing direct contact methods.
 - **Testimonials omitted.** Better to ship without than to invent them.
   Add them in a dedicated component later once you have real, attributed
   quotes — I can wire that in then.
@@ -74,13 +71,13 @@ app/
   page.tsx          Composes the single-page flow
   globals.css       Tailwind + grain + utilities
 components/
-  nav.tsx           Fixed nav, scroll-aware, book-call CTA
+  nav.tsx           Fixed nav, scroll-aware internal CTA
   hero.tsx          Display headline, stats strip, availability pill
   about.tsx         Impact-focused about + photo/monogram slot
   skills.tsx        Four grouped skill blocks
   work.tsx          4 case studies — Problem / Solution / Impact
   experience.tsx    5-year timeline, achievement-framed
-  contact.tsx       Final CTA with direct rows
+  contact.tsx       Availability CTA and project-fit rows
   footer.tsx        Signature, links, availability pill
   section.tsx       Section shell with § numbering
   reveal.tsx        Motion primitive for scroll-in

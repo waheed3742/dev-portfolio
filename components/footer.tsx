@@ -18,17 +18,17 @@ export default function Footer() {
           </div>
 
           <nav className="grid grid-cols-2 gap-x-14 gap-y-3 md:grid-cols-2">
-            <a href={`mailto:${site.email}`} className="link-underline text-sm text-fg">
-              Email
+            <a href="#work" className="link-underline text-sm text-fg">
+              Work
             </a>
-            {/* <a href={site.bookingUrl} target="_blank" rel="noreferrer" className="link-underline text-sm text-fg">
-              Book a call
-            </a> */}
-            <a href={site.social.linkedin} target="_blank" rel="noreferrer" className="link-underline text-sm text-fg">
-              LinkedIn
+            <a href="#experience" className="link-underline text-sm text-fg">
+              Experience
             </a>
-            <a href={site.social.github} target="_blank" rel="noreferrer" className="link-underline text-sm text-fg">
-              GitHub
+            <a href="#skills" className="link-underline text-sm text-fg">
+              Skills
+            </a>
+            <a href="#contact" className="link-underline text-sm text-fg">
+              Availability
             </a>
           </nav>
         </div>

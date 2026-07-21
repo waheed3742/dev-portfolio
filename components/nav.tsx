@@ -2,14 +2,13 @@
 
 import { useEffect, useState } from "react";
 import clsx from "clsx";
-import { site } from "@/lib/data";
 
 const links = [
   { href: "#about", label: "About" },
   { href: "#skills", label: "Skills" },
   { href: "#work", label: "Work" },
   { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
+  { href: "#contact", label: "Availability" },
 ];
 
 export default function Nav() {
@@ -51,12 +50,10 @@ export default function Nav() {
         </nav>
 
         <a
-          href={site.bookingUrl}
-          target="_blank"
-          rel="noreferrer"
+          href="#work"
           className="group inline-flex items-center gap-2 rounded-full border border-fg/20 bg-transparent px-4 py-2 text-sm font-medium text-fg transition-all hover:border-accent hover:bg-accent hover:text-bg"
         >
-          Book a call
+          View work
           <svg
             width="12"
             height="12"

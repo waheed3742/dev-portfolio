@@ -54,7 +54,7 @@ export default function About() {
                 </span>
               </div>
               <span className="absolute bottom-4 left-4 font-mono text-[10px] uppercase tracking-widest text-soft">
-                Lahore · UTC+5
+                Remote
               </span>
             </div>
 
@@ -66,9 +66,9 @@ export default function About() {
                 </p>
               </div>
               <div>
-                <div className="eyebrow mb-2">Based in</div>
+                <div className="eyebrow mb-2">Collaboration</div>
                 <p className="text-sm text-fg">
-                  Pakistan · overlapping cleanly with EU &amp; UK mornings.
+                  Async-first delivery with clear weekly review points.
                 </p>
               </div>
             </div>

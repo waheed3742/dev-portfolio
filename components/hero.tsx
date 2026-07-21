@@ -67,12 +67,10 @@ export default function Hero() {
           <div className="flex flex-col items-start gap-6">
             <div className="flex flex-wrap items-center gap-3">
               <a
-                href={site.bookingUrl}
-                target="_blank"
-                rel="noreferrer"
+                href="#work"
                 className="inline-flex items-center gap-2 rounded-full bg-fg px-6 py-3 text-sm font-medium text-bg transition-all hover:-translate-y-0.5 hover:bg-accent"
               >
-                Start a conversation
+                Review case studies
                 <svg
                   width="14"
                   height="14"
@@ -90,14 +88,14 @@ export default function Hero() {
                 </svg>
               </a>
               <a
-                href="#work"
+                href="#experience"
                 className="inline-flex items-center gap-2 rounded-full border border-fg/20 px-6 py-3 text-sm font-medium text-fg transition-colors hover:border-fg/40"
               >
-                Review case studies
+                View experience
               </a>
             </div>
             <span className="font-mono text-[11px] tracking-wide text-soft">
-              {site.responseTime} · EU/UK friendly hours
+              {site.responseTime}
             </span>
           </div>
         </motion.div>

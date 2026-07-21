@@ -3,18 +3,9 @@ export const site = {
   firstName: "Muhammad",
   role: "Senior Full-Stack Engineer",
   positioning: "Laravel + MERN",
-  email: "waheedm3742@gmail.com",
-  phone: "+92 303 0220582",
-  location: "Remote · UTC+5",
-  bookingUrl: "https://cal.com/waheed.dev",
-  responseTime: "Usually replies within 4 hours",
+  location: "Remote collaboration",
+  responseTime: "Proposal responses handled through the hiring platform",
   availability: "Currently taking one new engagement per month",
-  social: {
-    linkedin: "https://www.linkedin.com/in/muhammad-waheed-a46875214/",
-    github: "https://github.com/waheed3742",
-    upwork: "#",
-    twitter: "#",
-  },
 };
 
 export const skills = [
